@@ -1,0 +1,14 @@
+# The journal's settings, public when the journal is. Private ones go in the file given by
+# colette::private_config_path(). See vignette("journal", package = "colette").
+title: Romain François's journal
+organisation: Romain François
+visibility: public
+author:
+  github: romainfrancois
+  name: Romain François
+  short_name: Romain
+timezone: Europe/Paris
+sources:
+  repos: []
+entries:
+  format: md
