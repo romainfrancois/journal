@@ -9,7 +9,7 @@ This journal is public. Nothing private goes in it: no private repository, no na
   per repository, named after it, and what is still open at the end.
 - Record what happened (merged, opened, closed, decided), and link to it
   rather than copying it: `[owner/repo#12](https://github.com/owner/repo/issues/12)`.
+- Write in the first person, as Romain: “I merged…”, “I decided…”. Name other people.
 - Say who decided, when it was a decision.
-- Write records without a subject: "Opened…", "Merged…".
-- What Romain thinks is in Romain's words, in the first person or quoted. Nobody
-  rewords it, and an agent never writes as "I".
+- What Romain thinks is in Romain's words. Nobody rewords it, and an agent adds no opinion, feeling or
+  reason that Romain did not give.
