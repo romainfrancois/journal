@@ -3,3 +3,5 @@
 /_website/sidebar.yml
 
 **/*.quarto_ipynb
+/_website/front.md
+/_website/pages.txt
