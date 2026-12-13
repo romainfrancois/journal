@@ -12,3 +12,5 @@ sources:
   repos: []
 entries:
   format: md
+editorial:
+  voice: first
